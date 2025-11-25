@@ -1,0 +1,13 @@
+a_level_score = int(input("Enter your A level score:"))
+work_experience = input("Do you have work experience, yes or no?: ")
+if a_level_score >= 120:
+    print("Admitted to General Studies")
+else:
+    if a_level_score >= 100:
+        if work_experience == "yes":
+            print("Admitted to General Studies")
+        else:
+            if a_level_score < 70:
+                print("Application Rejected")
+            else:
+                print("Interview required")
